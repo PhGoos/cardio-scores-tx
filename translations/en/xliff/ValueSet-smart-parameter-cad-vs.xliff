@@ -1,0 +1,225 @@
+<?xml version="1.0" ?>
+
+<xliff xmlns="urn:oasis:names:tc:xliff:document:2.0" version="2.0">
+  <file source-language="de" target-language="en" id="ValueSet-smart-parameter-cad-vs" original="Resource ValueSet-smart-parameter-cad-vs" datatype="KEYVALUEJSON">
+    <body>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.name">
+             <notes>
+               <note id="n1">ValueSet.name</note>
+             </notes>
+        <source>SMARTParameterCADVS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.title">
+             <notes>
+               <note id="n1">ValueSet.title</note>
+             </notes>
+        <source>SMART Parameter CAD VS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.publisher">
+             <notes>
+               <note id="n1">ValueSet.publisher</note>
+             </notes>
+        <source>Institut für Medizinische Informatik</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ContactDetail.name">
+             <notes>
+               <note id="n1">ContactDetail.name</note>
+             </notes>
+        <source>Institut für Medizinische Informatik</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.description">
+             <notes>
+               <note id="n1">ValueSet.description</note>
+             </notes>
+        <source>Dieses Value Set bildet die relevanten SNOMED CT, ICD-10-GM und OPS-Codes für den Parameter **CAD** (Coronary artery disease) im SMART-Score ab.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>I21</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>I22</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>I24</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>I25</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>53741008</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>22298006</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>8-837.00</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>8-837.01</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>8-837.k</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>8-837.m</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>8-837.p</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>8-837.u</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>8-837.v</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>8-837.w</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>8-83d.0</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>8-83d.1</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>8-83d.2</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>8-83d.b</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>5-360.2</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>5-360.3</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>5-360.4</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>5-361</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>5-362</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>5-363.1</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>5-363.2</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ValueSet-smart-parameter-cad-vs" resname="ValueSet.compose.include.filter.value">
+             <notes>
+               <note id="n1">ValueSet.compose.include.filter.value</note>
+             </notes>
+        <source>5-363.4</source>
+        <target></target>
+      </trans-unit>
+    </body>
+  </file>
+</xliff>

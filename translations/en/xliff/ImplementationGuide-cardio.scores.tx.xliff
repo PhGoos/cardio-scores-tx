@@ -164,6 +164,34 @@
         <source>Alle Codes aus ScoreComponentEvidenceCS.</source>
         <target></target>
       </trans-unit>
+      <trans-unit id="ImplementationGuide-cardio.scores.tx" resname="ImplementationGuide.definition.resource.name">
+             <notes>
+               <note id="n1">ImplementationGuide.definition.resource.name</note>
+             </notes>
+        <source>SMART Parameter CAD VS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ImplementationGuide-cardio.scores.tx" resname="ImplementationGuide.definition.resource.description">
+             <notes>
+               <note id="n1">ImplementationGuide.definition.resource.description</note>
+             </notes>
+        <source>Dieses Value Set bildet die relevanten SNOMED CT, ICD-10-GM und OPS-Codes für den Parameter **CAD** (Coronary artery disease) im SMART-Score ab.</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ImplementationGuide-cardio.scores.tx" resname="ImplementationGuide.definition.resource.name">
+             <notes>
+               <note id="n1">ImplementationGuide.definition.resource.name</note>
+             </notes>
+        <source>SMART Parameter CVD VS</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="ImplementationGuide-cardio.scores.tx" resname="ImplementationGuide.definition.resource.description">
+             <notes>
+               <note id="n1">ImplementationGuide.definition.resource.description</note>
+             </notes>
+        <source>Dieses Value Set bildet die relevanten SNOMED CT und ICD-10-GM-Codes für den Parameter **CVD** (Cerebrovascular disease) im SMART-Score ab.</source>
+        <target></target>
+      </trans-unit>
       <trans-unit id="ImplementationGuide-cardio.scores.tx" resname="ImplementationGuide.definition.page.title">
              <notes>
                <note id="n1">ImplementationGuide.definition.page.title</note>

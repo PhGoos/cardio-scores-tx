@@ -25,7 +25,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n11ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I50 (\"undefined\")]\"\n17ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I50\"\n18ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n19ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n20ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I50\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I50 (\"undefined\")]\"\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I50\"\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I50\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -184,7 +184,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#E13 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#E13\"\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"E13\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#E13 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#E13\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"E13\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -237,7 +237,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#E14 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#E14\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"E14\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#E14 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#E14\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"E14\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -290,7 +290,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I10 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I10\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I10\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I10 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I10\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I10\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -343,7 +343,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I15 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I15\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I15\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I15 (\"undefined\")]\"\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I15\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I15\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -396,7 +396,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I63 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I63\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I63\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I63 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I63\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I63\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -442,8 +442,8 @@ e: {
   "url" : "http://klinikum.uni-heidelberg.de/ValueSet/chadsva-parameter-s2-vs-inc-1",
   "status" : "active",
   "expansion" : {
-    "identifier" : "urn:uuid:058f7874-109b-4e11-8e8b-5840536a0fde",
-    "timestamp" : "2026-11-23T09:44:34.477Z",
+    "identifier" : "urn:uuid:d2e22e59-afea-4eff-9905-ee581d0c475b",
+    "timestamp" : "2026-12-02T17:57:01.455Z",
     "total" : 1,
     "offset" : 0,
     "parameter" : [{
@@ -559,7 +559,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#H34 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#H34\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"H34\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#H34 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#H34\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"H34\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -655,11 +655,11 @@ e: {
   "source" : localhost,
   "valueSet" : {
   "resourceType" : "ValueSet",
-  "url" : "http://klinikum.uni-heidelberg.de/ValueSet/chadsva-parameter-s2-vs-inc-12",
+  "url" : "http://klinikum.uni-heidelberg.de/ValueSet/chadsva-parameter-s2-vs-inc-11",
   "status" : "active",
   "expansion" : {
-    "identifier" : "urn:uuid:450a9cf0-04ed-4314-9d0d-b59248fdef14",
-    "timestamp" : "2026-11-23T09:44:34.547Z",
+    "identifier" : "urn:uuid:849fe15e-db76-4b78-9dbd-ab38e1fe052f",
+    "timestamp" : "2026-12-02T17:57:01.523Z",
     "total" : 1,
     "offset" : 0,
     "parameter" : [{
@@ -715,8 +715,8 @@ e: {
   "url" : "http://klinikum.uni-heidelberg.de/ValueSet/chadsva-parameter-s2-vs-inc-1",
   "status" : "active",
   "expansion" : {
-    "identifier" : "urn:uuid:f706175d-a8d5-4372-9c4a-580a41c7ca9e",
-    "timestamp" : "2026-11-23T09:44:34.554Z",
+    "identifier" : "urn:uuid:4fa10921-bf9f-4ec2-b441-c2bbc01a68d1",
+    "timestamp" : "2026-12-02T17:57:01.530Z",
     "total" : 1,
     "offset" : 0,
     "parameter" : [{
@@ -769,11 +769,11 @@ e: {
   "source" : localhost,
   "valueSet" : {
   "resourceType" : "ValueSet",
-  "url" : "http://klinikum.uni-heidelberg.de/ValueSet/chadsva-parameter-s2-vs-inc-12",
+  "url" : "http://klinikum.uni-heidelberg.de/ValueSet/chadsva-parameter-s2-vs-inc-11",
   "status" : "active",
   "expansion" : {
-    "identifier" : "urn:uuid:69bac31a-7f26-4912-8d5d-f690f60317be",
-    "timestamp" : "2026-11-23T09:44:34.561Z",
+    "identifier" : "urn:uuid:9d1ddb8f-54eb-4374-860c-aa94c2d2ac16",
+    "timestamp" : "2026-12-02T17:57:01.538Z",
     "total" : 1,
     "offset" : 0,
     "parameter" : [{
@@ -889,7 +889,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I22 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I22\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I22\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I22 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I22\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I22\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -942,7 +942,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I24 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I24\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I24\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I24 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I24\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I24\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -995,7 +995,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I25 (\"undefined\")]\"\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I25\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I25\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I25 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I25\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I25\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -1044,8 +1044,8 @@ e: {
   "url" : "http://klinikum.uni-heidelberg.de/ValueSet/chadsva-parameter-v-vs-inc-4",
   "status" : "active",
   "expansion" : {
-    "identifier" : "urn:uuid:a4871adb-e57b-47a2-a66d-4475d65ac7ba",
-    "timestamp" : "2026-11-23T09:44:34.595Z",
+    "identifier" : "urn:uuid:f786c290-e25e-4b89-a4d8-728c6d206b64",
+    "timestamp" : "2026-12-02T17:57:01.580Z",
     "total" : 2,
     "offset" : 0,
     "parameter" : [{
@@ -1113,7 +1113,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I70.2 (\"undefined\")]\"\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I70.2\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I70.2\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I70.2 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I70.2\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I70.2\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -1162,8 +1162,8 @@ e: {
   "url" : "http://klinikum.uni-heidelberg.de/ValueSet/chadsva-parameter-v-vs-inc-10",
   "status" : "active",
   "expansion" : {
-    "identifier" : "urn:uuid:4382fe9a-742b-4b2c-a11f-d6378ce3e267",
-    "timestamp" : "2026-11-23T09:44:34.627Z",
+    "identifier" : "urn:uuid:d525d0ed-5cb4-4f1e-b961-e73cd2478c9b",
+    "timestamp" : "2026-12-02T17:57:01.615Z",
     "total" : 2,
     "offset" : 0,
     "parameter" : [{
@@ -1227,8 +1227,8 @@ e: {
   "url" : "http://klinikum.uni-heidelberg.de/ValueSet/chadsva-parameter-v-vs-inc-4",
   "status" : "active",
   "expansion" : {
-    "identifier" : "urn:uuid:42093c90-f16a-45f3-9721-478b128d2531",
-    "timestamp" : "2026-11-23T09:44:34.634Z",
+    "identifier" : "urn:uuid:b6dd2ccc-a731-47ad-b454-ea09c28249d3",
+    "timestamp" : "2026-12-02T17:57:01.622Z",
     "total" : 2,
     "offset" : 0,
     "parameter" : [{
@@ -1292,8 +1292,8 @@ e: {
   "url" : "http://klinikum.uni-heidelberg.de/ValueSet/chadsva-parameter-v-vs-inc-10",
   "status" : "active",
   "expansion" : {
-    "identifier" : "urn:uuid:1115c916-fbf3-45cc-865c-d5feb894f5d1",
-    "timestamp" : "2026-11-23T09:44:34.642Z",
+    "identifier" : "urn:uuid:fdc45656-37da-473f-bd1d-d06bfb5463f9",
+    "timestamp" : "2026-12-02T17:57:01.629Z",
     "total" : 2,
     "offset" : 0,
     "parameter" : [{
@@ -1335,6 +1335,152 @@ e: {
   "error" : ""
 }
 -------------------------------------------------------------------------------------
+{"hierarchical" : false, "language": "de", "valueSet" :{
+  "resourceType" : "ValueSet",
+  "compose" : {
+    "inactive" : false,
+    "include" : [{
+      "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+      "concept" : [{
+        "code" : "I21.41"
+      },
+      {
+        "code" : "I25.3"
+      },
+      {
+        "code" : "I25.4"
+      }]
+    }]
+  }
+}}####
+e: {
+  "source" : localhost,
+  "valueSet" : {
+  "resourceType" : "ValueSet",
+  "url" : "http://klinikum.uni-heidelberg.de/ValueSet/smart-parameter-cad-vs-inc-26",
+  "status" : "active",
+  "expansion" : {
+    "identifier" : "urn:uuid:53d992d1-51de-464e-9b23-7ee2eb068f94",
+    "timestamp" : "2026-12-02T17:57:01.770Z",
+    "total" : 3,
+    "offset" : 0,
+    "parameter" : [{
+      "name" : "displayLanguage",
+      "valueCode" : "de"
+    },
+    {
+      "name" : "excludeNested",
+      "valueBoolean" : true
+    },
+    {
+      "name" : "offset",
+      "valueInteger" : 0
+    },
+    {
+      "name" : "count",
+      "valueInteger" : 1000
+    },
+    {
+      "name" : "used-codesystem",
+      "valueUri" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026"
+    },
+    {
+      "name" : "system-version",
+      "valueUri" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026"
+    }],
+    "contains" : [{
+      "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+      "code" : "I21.41",
+      "display" : "Akuter subendokardialer Myokardinfarkt, Typ-2-Infarkt"
+    },
+    {
+      "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+      "code" : "I25.3",
+      "display" : "Herz-(Wand-)Aneurysma"
+    },
+    {
+      "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+      "code" : "I25.4",
+      "display" : "Koronararterienaneurysma"
+    }]
+  }
+},
+  "error" : ""
+}
+-------------------------------------------------------------------------------------
+{"hierarchical" : false, "language": "en", "valueSet" :{
+  "resourceType" : "ValueSet",
+  "compose" : {
+    "inactive" : false,
+    "include" : [{
+      "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+      "concept" : [{
+        "code" : "I21.41"
+      },
+      {
+        "code" : "I25.3"
+      },
+      {
+        "code" : "I25.4"
+      }]
+    }]
+  }
+}}####
+e: {
+  "source" : localhost,
+  "valueSet" : {
+  "resourceType" : "ValueSet",
+  "url" : "http://klinikum.uni-heidelberg.de/ValueSet/smart-parameter-cad-vs-inc-26",
+  "status" : "active",
+  "expansion" : {
+    "identifier" : "urn:uuid:a14e4ce5-598a-4733-a19d-3cc265fff767",
+    "timestamp" : "2026-12-02T17:57:01.780Z",
+    "total" : 3,
+    "offset" : 0,
+    "parameter" : [{
+      "name" : "displayLanguage",
+      "valueCode" : "en"
+    },
+    {
+      "name" : "excludeNested",
+      "valueBoolean" : true
+    },
+    {
+      "name" : "offset",
+      "valueInteger" : 0
+    },
+    {
+      "name" : "count",
+      "valueInteger" : 1000
+    },
+    {
+      "name" : "used-codesystem",
+      "valueUri" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026"
+    },
+    {
+      "name" : "system-version",
+      "valueUri" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026"
+    }],
+    "contains" : [{
+      "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+      "code" : "I21.41",
+      "display" : "Akuter subendokardialer Myokardinfarkt, Typ-2-Infarkt"
+    },
+    {
+      "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+      "code" : "I25.3",
+      "display" : "Herz-(Wand-)Aneurysma"
+    },
+    {
+      "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+      "code" : "I25.4",
+      "display" : "Koronararterienaneurysma"
+    }]
+  }
+},
+  "error" : ""
+}
+-------------------------------------------------------------------------------------
 {"code" : {
   "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
   "code" : "I50"
@@ -1361,7 +1507,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I50 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I50\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I50\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I50 (\"undefined\")]\"\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I50\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I50\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -1467,7 +1613,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#E11 (\"undefined\")]\"\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#E11\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"E11\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#E11 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#E11\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"E11\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -1520,7 +1666,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#E13 (\"undefined\")]\"\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#E13\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"E13\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#E13 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#E13\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"E13\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -1573,7 +1719,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#E14 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#E14\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"E14\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#E14 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#E14\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"E14\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -1679,7 +1825,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I15 (\"undefined\")]\"\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I15\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I15\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I15 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I15\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I15\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -1785,7 +1931,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I69.3 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I69.3\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I69.3\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I69.3 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I69.3\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I69.3\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -1838,7 +1984,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#G45 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#G45\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"G45\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#G45 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#G45\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"G45\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -1944,7 +2090,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I74 (\"undefined\")]\"\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I74\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I74\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I74 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I74\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I74\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -1997,7 +2143,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I63.6 (\"undefined\")]\"\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I63.6\"\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I63.6\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I63.6 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I63.6\"\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n2ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I63.6\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -2050,7 +2196,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I21 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I21\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I21\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I21 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I21\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I21\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -2103,7 +2249,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I22 (\"undefined\")]\"\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I22\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I22\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I22 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I22\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I22\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -2156,7 +2302,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I24 (\"undefined\")]\"\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I24\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I24\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I24 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I24\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I24\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -2209,7 +2355,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I25 (\"undefined\")]\"\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I25\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I25\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I25 (\"undefined\")]\"\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I25\"\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I25\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -2367,7 +2513,7 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
-  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I70.2 (\"undefined\")]\"\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I70.2\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I70.2\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I70.2 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I70.2\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I70.2\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
@@ -2473,6 +2619,269 @@ v: {
   "severity" : "warning",
   "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
   "server" : "https://localhost/fhir",
+  "issues" : {
+  "resourceType" : "OperationOutcome",
+  "issue" : [{
+    "extension" : [{
+      "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+      "valueString" : "CODESYSTEM_VERSION_NEEDED"
+    },
+    {
+      "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-server",
+      "valueUrl" : "https://localhost/fhir"
+    }],
+    "severity" : "warning",
+    "code" : "business-rule",
+    "details" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
+        "code" : "invalid-data"
+      }],
+      "text" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version"
+    },
+    "expression" : ["Coding.version"]
+  }]
+}
+
+}
+-------------------------------------------------------------------------------------
+{"code" : {
+  "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+  "code" : "I21.41"
+}, "valueSet" :null, "langs":"de", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "exampleOK":"true", "membershipOnly":"false", "displayWarningMode":"true", "versionFlexible":"true", "externalSource":"ValueSet[http://klinikum.uni-heidelberg.de/ValueSet/smart-parameter-cad-vs|0.1.0]", "profile": {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueCanonical" : "http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"
+  },
+  {
+    "name" : "system-version",
+    "valueCanonical" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "de"
+  }]
+}}####
+v: {
+  "display" : "Akuter subendokardialer Myokardinfarkt, Typ-2-Infarkt",
+  "code" : "I21.41",
+  "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+  "version" : "2026",
+  "severity" : "warning",
+  "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
+  "server" : "https://localhost/fhir",
+  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I21.41 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I21.41\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I21.41\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "issues" : {
+  "resourceType" : "OperationOutcome",
+  "issue" : [{
+    "extension" : [{
+      "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+      "valueString" : "CODESYSTEM_VERSION_NEEDED"
+    },
+    {
+      "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-server",
+      "valueUrl" : "https://localhost/fhir"
+    }],
+    "severity" : "warning",
+    "code" : "business-rule",
+    "details" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
+        "code" : "invalid-data"
+      }],
+      "text" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version"
+    },
+    "expression" : ["Coding.version"]
+  }]
+}
+
+}
+-------------------------------------------------------------------------------------
+{"code" : {
+  "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+  "code" : "I25.3"
+}, "valueSet" :null, "langs":"de", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "exampleOK":"true", "membershipOnly":"false", "displayWarningMode":"true", "versionFlexible":"true", "externalSource":"ValueSet[http://klinikum.uni-heidelberg.de/ValueSet/smart-parameter-cad-vs|0.1.0]", "profile": {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueCanonical" : "http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"
+  },
+  {
+    "name" : "system-version",
+    "valueCanonical" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "de"
+  }]
+}}####
+v: {
+  "display" : "Herz-(Wand-)Aneurysma",
+  "code" : "I25.3",
+  "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+  "version" : "2026",
+  "severity" : "warning",
+  "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
+  "server" : "https://localhost/fhir",
+  "issues" : {
+  "resourceType" : "OperationOutcome",
+  "issue" : [{
+    "extension" : [{
+      "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+      "valueString" : "CODESYSTEM_VERSION_NEEDED"
+    },
+    {
+      "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-server",
+      "valueUrl" : "https://localhost/fhir"
+    }],
+    "severity" : "warning",
+    "code" : "business-rule",
+    "details" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
+        "code" : "invalid-data"
+      }],
+      "text" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version"
+    },
+    "expression" : ["Coding.version"]
+  }]
+}
+
+}
+-------------------------------------------------------------------------------------
+{"code" : {
+  "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+  "code" : "I25.4"
+}, "valueSet" :null, "langs":"de", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "exampleOK":"true", "membershipOnly":"false", "displayWarningMode":"true", "versionFlexible":"true", "externalSource":"ValueSet[http://klinikum.uni-heidelberg.de/ValueSet/smart-parameter-cad-vs|0.1.0]", "profile": {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueCanonical" : "http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"
+  },
+  {
+    "name" : "system-version",
+    "valueCanonical" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "de"
+  }]
+}}####
+v: {
+  "display" : "Koronararterienaneurysma",
+  "code" : "I25.4",
+  "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+  "version" : "2026",
+  "severity" : "warning",
+  "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
+  "server" : "https://localhost/fhir",
+  "issues" : {
+  "resourceType" : "OperationOutcome",
+  "issue" : [{
+    "extension" : [{
+      "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+      "valueString" : "CODESYSTEM_VERSION_NEEDED"
+    },
+    {
+      "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-server",
+      "valueUrl" : "https://localhost/fhir"
+    }],
+    "severity" : "warning",
+    "code" : "business-rule",
+    "details" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
+        "code" : "invalid-data"
+      }],
+      "text" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version"
+    },
+    "expression" : ["Coding.version"]
+  }]
+}
+
+}
+-------------------------------------------------------------------------------------
+{"code" : {
+  "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+  "code" : "I69.3"
+}, "valueSet" :null, "langs":"de", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "exampleOK":"true", "membershipOnly":"false", "displayWarningMode":"true", "versionFlexible":"true", "externalSource":"ValueSet[http://klinikum.uni-heidelberg.de/ValueSet/smart-parameter-cvd-vs|0.1.0]", "profile": {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueCanonical" : "http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"
+  },
+  {
+    "name" : "system-version",
+    "valueCanonical" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "de"
+  }]
+}}####
+v: {
+  "display" : "Folgen eines Hirninfarktes",
+  "code" : "I69.3",
+  "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+  "version" : "2026",
+  "severity" : "warning",
+  "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
+  "server" : "https://localhost/fhir",
+  "diagnostics" : "0ms tx-op\n0ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I69.3 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I69.3\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I69.3\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
+  "issues" : {
+  "resourceType" : "OperationOutcome",
+  "issue" : [{
+    "extension" : [{
+      "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-message-id",
+      "valueString" : "CODESYSTEM_VERSION_NEEDED"
+    },
+    {
+      "url" : "http://hl7.org/fhir/StructureDefinition/operationoutcome-issue-server",
+      "valueUrl" : "https://localhost/fhir"
+    }],
+    "severity" : "warning",
+    "code" : "business-rule",
+    "details" : {
+      "coding" : [{
+        "system" : "http://hl7.org/fhir/tools/CodeSystem/tx-issue-type",
+        "code" : "invalid-data"
+      }],
+      "text" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version"
+    },
+    "expression" : ["Coding.version"]
+  }]
+}
+
+}
+-------------------------------------------------------------------------------------
+{"code" : {
+  "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+  "code" : "I63.6"
+}, "valueSet" :null, "langs":"de", "useServer":"true", "useClient":"true", "guessSystem":"false", "noAbstract":"false", "activeOnly":"false", "exampleOK":"true", "membershipOnly":"false", "displayWarningMode":"true", "versionFlexible":"true", "externalSource":"ValueSet[http://klinikum.uni-heidelberg.de/ValueSet/smart-parameter-cvd-vs|0.1.0]", "profile": {
+  "resourceType" : "Parameters",
+  "parameter" : [{
+    "name" : "system-version",
+    "valueCanonical" : "http://snomed.info/sct|http://snomed.info/sct/900000000000207008/version/20260701"
+  },
+  {
+    "name" : "system-version",
+    "valueCanonical" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026"
+  },
+  {
+    "name" : "defaultDisplayLanguage",
+    "valueCode" : "de"
+  }]
+}}####
+v: {
+  "display" : "Hirninfarkt durch Thrombose der Hirnvenen, nichteitrig",
+  "code" : "I63.6",
+  "system" : "http://fhir.de/CodeSystem/bfarm/icd-10-gm",
+  "version" : "2026",
+  "severity" : "warning",
+  "error" : "The code system 'http://fhir.de/CodeSystem/bfarm/icd-10-gm' says that a version must be specified when it is referenced (versionNeeded = true), but this coding has no version",
+  "server" : "https://localhost/fhir",
+  "diagnostics" : "0ms tx-op\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Validate \"[http://fhir.de/CodeSystem/bfarm/icd-10-gm#I63.6 (\"undefined\")]\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Check \"http://fhir.de/CodeSystem/bfarm/icd-10-gm#I63.6\"\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: CodeSystem found: http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026 for http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: check code in (http://fhir.de/CodeSystem/bfarm/icd-10-gm) at Coding\n1ms http://fhir.de/ValueSet/bfarm/icd-10-gm|2026: Code \"I63.6\" found in http://fhir.de/CodeSystem/bfarm/icd-10-gm|2026",
   "issues" : {
   "resourceType" : "OperationOutcome",
   "issue" : [{
