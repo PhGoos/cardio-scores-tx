@@ -27,3 +27,6 @@ Description: "Klassifiziert die Evidenzlage für die Bewertung eines Score-Krite
 
 * #conflicting "Widersprüchlich"
     "Verwertbare Quellen geben für denselben Patienten, dasselbe Kriterium und denselben relevanten Zeitraum gegensätzliche Antworten. Der Widerspruch ist ungeklärt."
+
+* #user-input "Nutzereingabe"
+    "Die Wert der Komponente wurde durch eine direkte Eingabe des Nutzers bestimmt, der die Verantwortung für die Korrektheit der Eingabe trägt."

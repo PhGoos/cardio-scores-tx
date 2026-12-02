@@ -92,6 +92,18 @@
       "context" : "CodeSystem.concept.definition",
       "source" : "Verwertbare Quellen geben für denselben Patienten, dasselbe Kriterium und denselben relevanten Zeitraum gegensätzliche Antworten. Der Widerspruch ist ungeklärt.",
       "target" : null
+    },
+    {
+      "id" : "CodeSystem.concept.display",
+      "context" : "CodeSystem.concept.display",
+      "source" : "Nutzereingabe",
+      "target" : null
+    },
+    {
+      "id" : "CodeSystem.concept.definition",
+      "context" : "CodeSystem.concept.definition",
+      "source" : "Die Wert der Komponente wurde durch eine direkte Eingabe des Nutzers bestimmt, der die Verantwortung für die Korrektheit der Eingabe trägt.",
+      "target" : null
     }]
   }]
 }

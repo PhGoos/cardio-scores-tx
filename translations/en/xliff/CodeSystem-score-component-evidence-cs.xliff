@@ -108,6 +108,20 @@
         <source>Verwertbare Quellen geben für denselben Patienten, dasselbe Kriterium und denselben relevanten Zeitraum gegensätzliche Antworten. Der Widerspruch ist ungeklärt.</source>
         <target></target>
       </trans-unit>
+      <trans-unit id="CodeSystem-score-component-evidence-cs" resname="CodeSystem.concept.display">
+             <notes>
+               <note id="n1">CodeSystem.concept.display</note>
+             </notes>
+        <source>Nutzereingabe</source>
+        <target></target>
+      </trans-unit>
+      <trans-unit id="CodeSystem-score-component-evidence-cs" resname="CodeSystem.concept.definition">
+             <notes>
+               <note id="n1">CodeSystem.concept.definition</note>
+             </notes>
+        <source>Die Wert der Komponente wurde durch eine direkte Eingabe des Nutzers bestimmt, der die Verantwortung für die Korrektheit der Eingabe trägt.</source>
+        <target></target>
+      </trans-unit>
     </body>
   </file>
 </xliff>

@@ -74,3 +74,13 @@ msgstr ""
 msgid "Verwertbare Quellen geben für denselben Patienten, dasselbe Kriterium und denselben relevanten Zeitraum gegensätzliche Antworten. Der Widerspruch ist ungeklärt."
 msgstr ""
 
+# CodeSystem.concept.display
+#: CodeSystem.concept.display
+msgid "Nutzereingabe"
+msgstr ""
+
+# CodeSystem.concept.definition
+#: CodeSystem.concept.definition
+msgid "Die Wert der Komponente wurde durch eine direkte Eingabe des Nutzers bestimmt, der die Verantwortung für die Korrektheit der Eingabe trägt."
+msgstr ""
+
